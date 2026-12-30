@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compare the two analytical bounds with numerical Gaussian QFI.
 
+**Application.** Restrict the covariance to opposite sublattices. Check why a singular value decomposition now yields independent mixed blocks. [Check the argument](../science/local-pairing.md).
+
 [Return to the result](../README.md)
+
+## Local pairing as a phase receiver
+
+Read J. Surace and L. Tagliacozzo, [*Fermionic Gaussian states*](https://arxiv.org/pdf/2111.08343v2), v2, §§2.3, 3.2–3.5 and 3.7–3.8. Restrict the covariance to opposite sublattices. Check why a singular value decomposition now yields independent mixed blocks. Then follow the [joint argument](../science/local-pairing.md).
