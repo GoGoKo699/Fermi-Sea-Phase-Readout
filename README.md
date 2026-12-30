@@ -20,6 +20,12 @@ Read the [model and proof](science/result.md) or follow the [30 learning milesto
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Local pairing as a phase receiver
+
+Two separated Gaussian receivers with a common pairing phase recover a positive fraction of the logarithmic phase information. Each uses only local gates and a terminal occupation measurement.
+
+[Derivation](science/local-pairing.md) · [Fermionic-Correlation-Readout](https://github.com/GoGoKo699/Fermionic-Correlation-Readout)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
