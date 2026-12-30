@@ -1,0 +1,10 @@
+# Reading a phase across a gap in a Fermi sea
+
+> Relative-phase QFI across a gap R between length-L windows is (2/π²) ln(L/R)+O(1), and any fixed fraction below unity costs Θ(ln(L/R)) passive cross-window mixers for L/R growing.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How many cross-window mixes extract a fixed fraction?
+- [Learning route](learning/README.md) — Which correlations carry a relative phase?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
