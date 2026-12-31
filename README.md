@@ -14,6 +14,10 @@ The receiver pairs singular modes of the cross-window correlations. One balanced
 
 This is local phase estimation at a nominal operating point on the infinite ground state. The cost counts coherent links across the gap and leaves the internal networks unrestricted.
 
+## [Balanced pairs across a discarded interval](science/separated-windows.md)
+
+Two length-L windows separated by R discarded sites yield order (ln(L/R))^(2/3) balanced pairs at joint squared fidelity 0.9 using local Gaussian channels without communication. The [joint analysis](science/separated-windows.md) connects this model with [Fermi-Sea-Pair-Yield](https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield).
+
 ## Explore the result
 
 Read the [model and proof](science/result.md) or follow the [30 learning milestones](learning/README.md). Run `python3 verification/check.py` with NumPy for the [finite checks](verification/check.py).

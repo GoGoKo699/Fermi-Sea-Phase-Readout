@@ -85,3 +85,7 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## Local pairing as a phase receiver
 
 Read J. Surace and L. Tagliacozzo, [*Fermionic Gaussian states*](https://arxiv.org/pdf/2111.08343v2), v2, §§2.3, 3.2–3.5 and 3.7–3.8. Restrict the covariance to opposite sublattices. Check why a singular value decomposition now yields independent mixed blocks. Then follow the [joint argument](../science/local-pairing.md).
+
+## Applying the final milestone to [balanced pairs across a discarded interval](../science/separated-windows.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Keep opposite sublattices and diagonalize their cross block. Determine which local covariances stay exactly one half. Compare your calculation with the [finite check](../verification/check_separated_windows.py).
